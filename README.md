@@ -5,4 +5,4 @@ Q2e: Que alguém com um formuário igual possa enviá-lo. Não tem essa camada d
 
 Q4f: Pois foi configurado o method do formulário do botão de sair para post. Isso traz segurança para a ação, evitando exclusões sem intenção.
 
-Q5h: (i) pois o usuário pode digitar o cmainho na url e acessar a página.
+Q5h: (i) pois o usuário pode digitar o cmainho na url e acessar a página. (ii) os dados da sessão
